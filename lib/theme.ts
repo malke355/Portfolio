@@ -1,7 +1,6 @@
 export type Theme = 'light' | 'dark'
 
 export const THEME_STORAGE_KEY = 'melkamu-theme'
-export const VISITED_STORAGE_KEY = 'melkamu-visited'
 
 /**
  * Runs inline in <head> before first paint. Anything here must be plain ES5
@@ -27,12 +26,6 @@ export const bootScript = `
     document.documentElement.classList.add('dark');
     document.documentElement.style.colorScheme = 'dark';
   }
-
-  try {
-    if (sessionStorage.getItem('${VISITED_STORAGE_KEY}')) {
-      document.documentElement.classList.add('skip-intro');
-    }
-  } catch (error) {}
 })();
 `
   .trim()
