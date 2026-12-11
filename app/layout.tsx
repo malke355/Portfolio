@@ -107,9 +107,8 @@ export default function RootLayout({
     >
       <head>
         <script
-          // Applies the stored theme and decides whether to skip the intro,
-          // both before first paint. Without this the page renders light and
-          // then flips, which is jarring.
+          // Applies the stored theme before first paint. Without this the page
+          // renders light and then flips, which is jarring.
           dangerouslySetInnerHTML={{ __html: bootScript }}
         />
       </head>
